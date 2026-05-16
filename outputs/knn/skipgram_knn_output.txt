@@ -1,0 +1,703 @@
+Model: SKIPGRAM
+Student ID: 225040254
+Selected words for detailed analysis: ['generally', 'powerful', 'difficult', 'gain']
+==================================================
+
+Overall Average Similarity: 0.5012
+
+--- All 50 Words KNN Results ---
+
+Query: july
+The similarity of june is 0.6948233246803284.
+The similarity of april is 0.6500396132469177.
+The similarity of march is 0.6492846012115479.
+The similarity of october is 0.5805045366287231.
+The similarity of september is 0.5783314108848572.
+The similarity of deliberations is 0.5687487721443176.
+The similarity of dp is 0.557509183883667.
+The similarity of tomorrow is 0.5376176834106445.
+The similarity of november is 0.5197691917419434.
+The similarity of 1989 is 0.5109336972236633.
+Average similarity for july: 0.5848
+
+Query: reliable
+The similarity of attraction is 0.5539240837097168.
+The similarity of teeco is 0.504161536693573.
+The similarity of selective is 0.502404510974884.
+The similarity of scrambled is 0.4915878474712372.
+The similarity of beneficial is 0.4881940186023712.
+The similarity of ahmad is 0.48724427819252014.
+The similarity of foresees is 0.47646814584732056.
+The similarity of escalates is 0.46119529008865356.
+The similarity of franchisee is 0.4607890546321869.
+The similarity of winder is 0.46077319979667664.
+Average similarity for reliable: 0.4887
+
+Query: play
+The similarity of noses is 0.49622854590415955.
+The similarity of erste is 0.493214875459671.
+The similarity of pave is 0.49245554208755493.
+The similarity of reputation is 0.48881450295448303.
+The similarity of employement is 0.4832019507884979.
+The similarity of move is 0.4684869945049286.
+The similarity of precluding is 0.4676971733570099.
+The similarity of gotten is 0.46474018692970276.
+The similarity of distortion is 0.4640274941921234.
+The similarity of deadlock is 0.45878246426582336.
+Average similarity for play: 0.4778
+
+Query: willing
+The similarity of unable is 0.6610245108604431.
+The similarity of likely is 0.6592267155647278.
+The similarity of trying is 0.6245021224021912.
+The similarity of asking is 0.5858250260353088.
+The similarity of able is 0.5681766271591187.
+The similarity of reluctant is 0.5372307896614075.
+The similarity of entitled is 0.5294708013534546.
+The similarity of reviewing is 0.5237811803817749.
+The similarity of ready is 0.5207449197769165.
+The similarity of going is 0.5196247100830078.
+Average similarity for willing: 0.5730
+
+Query: good
+The similarity of positive is 0.671980619430542.
+The similarity of sustainable is 0.590224027633667.
+The similarity of poor is 0.5563005208969116.
+The similarity of excellent is 0.5400056838989258.
+The similarity of better is 0.5102546811103821.
+The similarity of puzzled is 0.5083346366882324.
+The similarity of favourable is 0.504273533821106.
+The similarity of comparable is 0.5029773116111755.
+The similarity of responsible is 0.49990615248680115.
+The similarity of squares is 0.485087126493454.
+Average similarity for good: 0.5369
+
+Query: very
+The similarity of pretty is 0.5846660137176514.
+The similarity of still is 0.5671627521514893.
+The similarity of dilemma is 0.5222578048706055.
+The similarity of fairly is 0.5174903273582458.
+The similarity of reacting is 0.5135123133659363.
+The similarity of somewhat is 0.5039187669754028.
+The similarity of increasingly is 0.49176064133644104.
+The similarity of curtailment is 0.4836181700229645.
+The similarity of relatively is 0.4832020401954651.
+The similarity of extremely is 0.48317983746528625.
+Average similarity for very: 0.5151
+
+Query: patient
+The similarity of breslube is 0.5214347243309021.
+The similarity of diversity is 0.48501813411712646.
+The similarity of cliffs is 0.47279077768325806.
+The similarity of bbn is 0.4694840908050537.
+The similarity of pantasote is 0.46873608231544495.
+The similarity of lie is 0.4682324528694153.
+The similarity of crime is 0.4633331894874573.
+The similarity of designed is 0.4595431387424469.
+The similarity of tragedies is 0.457125723361969.
+The similarity of sidy is 0.452565997838974.
+Average similarity for patient: 0.4718
+
+Query: concerned
+The similarity of worried is 0.6815219521522522.
+The similarity of attacked is 0.5529842376708984.
+The similarity of wishful is 0.5524972081184387.
+The similarity of why is 0.5374389290809631.
+The similarity of convinced is 0.5215126872062683.
+The similarity of unsure is 0.5201643705368042.
+The similarity of confident is 0.5062977075576782.
+The similarity of worries is 0.5040959119796753.
+The similarity of blatantly is 0.4941995143890381.
+The similarity of bitterly is 0.49144119024276733.
+Average similarity for concerned: 0.5362
+
+Query: important
+The similarity of poses is 0.571333110332489.
+The similarity of deep is 0.5272017121315002.
+The similarity of suject is 0.5158976912498474.
+The similarity of difficult is 0.5141481757164001.
+The similarity of often is 0.4968433380126953.
+The similarity of doing is 0.49577760696411133.
+The similarity of disturbed is 0.49452224373817444.
+The similarity of experiencing is 0.48951560258865356.
+The similarity of trebled is 0.4854811728000641.
+The similarity of how is 0.48118776082992554.
+Average similarity for important: 0.5072
+
+Query: powerful
+The similarity of availability is 0.560676097869873.
+The similarity of surprises is 0.5449832677841187.
+The similarity of cutbacks is 0.531890332698822.
+The similarity of forces is 0.531073272228241.
+The similarity of serious is 0.5172025561332703.
+The similarity of technical is 0.5128352642059326.
+The similarity of danville is 0.5049704909324646.
+The similarity of ridicule is 0.5045566558837891.
+The similarity of cope is 0.4981863498687744.
+The similarity of remittance is 0.49704745411872864.
+Average similarity for powerful: 0.5203
+
+Query: quickly
+The similarity of soon is 0.5539339184761047.
+The similarity of much is 0.5381951332092285.
+The similarity of exactly is 0.51157546043396.
+The similarity of rapidly is 0.502882182598114.
+The similarity of plummet is 0.5011813044548035.
+The similarity of stay is 0.4926726818084717.
+The similarity of sufficiently is 0.49051669239997864.
+The similarity of windy is 0.48843151330947876.
+The similarity of distorted is 0.48695987462997437.
+The similarity of vero is 0.48343735933303833.
+Average similarity for quickly: 0.5050
+
+Query: generally
+The similarity of sluggish is 0.5687408447265625.
+The similarity of caution is 0.5398333072662354.
+The similarity of quiet is 0.5398073196411133.
+The similarity of monsoon is 0.5094985961914062.
+The similarity of faced is 0.5039456486701965.
+The similarity of busines is 0.4992333650588989.
+The similarity of absent is 0.49884048104286194.
+The similarity of hypertension is 0.49840638041496277.
+The similarity of attibuted is 0.4974094033241272.
+The similarity of sierras is 0.4956842064857483.
+Average similarity for generally: 0.5151
+
+Query: gradually
+The similarity of weaken is 0.5409194827079773.
+The similarity of reckoned is 0.5142903923988342.
+The similarity of reinforce is 0.4725147783756256.
+The similarity of succeed is 0.47121626138687134.
+The similarity of overproduction is 0.4671812057495117.
+The similarity of sycamore is 0.4645096957683563.
+The similarity of invoked is 0.46245819330215454.
+The similarity of staples is 0.4596503973007202.
+The similarity of balanced is 0.4584408104419708.
+The similarity of subsidising is 0.45607060194015503.
+Average similarity for gradually: 0.4767
+
+Query: happy
+The similarity of something is 0.6019067764282227.
+The similarity of really is 0.591480553150177.
+The similarity of wrong is 0.559201717376709.
+The similarity of playing is 0.5425130724906921.
+The similarity of fujitsu is 0.5364800095558167.
+The similarity of we is 0.5299559831619263.
+The similarity of conserving is 0.5260545611381531.
+The similarity of gotten is 0.5198705792427063.
+The similarity of weak is 0.5068941712379456.
+The similarity of mandated is 0.5015074014663696.
+Average similarity for happy: 0.5416
+
+Query: able
+The similarity of unable is 0.663383424282074.
+The similarity of fail is 0.5774440169334412.
+The similarity of willing is 0.5681766271591187.
+The similarity of reluctant is 0.5603976845741272.
+The similarity of unwilling is 0.557734489440918.
+The similarity of trying is 0.5515230894088745.
+The similarity of afford is 0.5315144658088684.
+The similarity of ready is 0.5297133326530457.
+The similarity of dedicate is 0.5187992453575134.
+The similarity of counterproductive is 0.5145522952079773.
+Average similarity for able: 0.5573
+
+Query: close
+The similarity of founder is 0.488116055727005.
+The similarity of vacate is 0.4747191369533539.
+The similarity of syndication is 0.47403737902641296.
+The similarity of len is 0.4703335762023926.
+The similarity of campos is 0.4691235423088074.
+The similarity of improve is 0.46855729818344116.
+The similarity of late is 0.4621114432811737.
+The similarity of planting is 0.461902916431427.
+The similarity of raws is 0.4559595584869385.
+The similarity of 6004 is 0.45418044924736023.
+Average similarity for close: 0.4679
+
+Query: near
+The similarity of foreseeable is 0.49741891026496887.
+The similarity of huai is 0.48074647784233093.
+The similarity of parcel is 0.46657806634902954.
+The similarity of princeton is 0.4660159647464752.
+The similarity of provinces is 0.46378326416015625.
+The similarity of pace is 0.4608623683452606.
+The similarity of unfavourable is 0.4570790231227875.
+The similarity of attests is 0.4512988328933716.
+The similarity of quarries is 0.44618046283721924.
+The similarity of outside is 0.4449304938316345.
+Average similarity for near: 0.4635
+
+Query: saturday
+The similarity of monday is 0.6068166494369507.
+The similarity of thursday is 0.534186065196991.
+The similarity of evening is 0.5339673757553101.
+The similarity of friday is 0.5294727087020874.
+The similarity of commenting is 0.5085967183113098.
+The similarity of announcement is 0.5017118453979492.
+The similarity of linda is 0.5016660094261169.
+The similarity of trasaction is 0.48791271448135376.
+The similarity of visited is 0.481611430644989.
+The similarity of gaviria is 0.467476487159729.
+Average similarity for saturday: 0.5153
+
+Query: friend
+The similarity of merchandiser is 0.5404309034347534.
+The similarity of abstaining is 0.4970511496067047.
+The similarity of sandsport is 0.45604661107063293.
+The similarity of presidential is 0.44976821541786194.
+The similarity of ucpb is 0.4484410285949707.
+The similarity of remainder is 0.44407156109809875.
+The similarity of gotaas is 0.4406493306159973.
+The similarity of stewart is 0.4404405355453491.
+The similarity of downgrading is 0.43982377648353577.
+The similarity of meats is 0.43752583861351013.
+Average similarity for friend: 0.4594
+
+Query: company
+The similarity of bruyn is 0.47788679599761963.
+The similarity of acra is 0.47389259934425354.
+The similarity of polyurethanes is 0.4617905020713806.
+The similarity of companies is 0.46124348044395447.
+The similarity of sandi is 0.4590011239051819.
+The similarity of krutikhin is 0.4491080641746521.
+The similarity of agency is 0.4477946162223816.
+The similarity of urban is 0.43642717599868774.
+The similarity of floaters is 0.4353579580783844.
+The similarity of ers is 0.43433210253715515.
+Average similarity for company: 0.4537
+
+Query: road
+The similarity of pertinent is 0.5414677858352661.
+The similarity of pais is 0.48721131682395935.
+The similarity of 2005 is 0.4721137583255768.
+The similarity of ice is 0.46221238374710083.
+The similarity of backstop is 0.4567617177963257.
+The similarity of enhanced is 0.45563265681266785.
+The similarity of pit is 0.45436567068099976.
+The similarity of aegean is 0.4542030692100525.
+The similarity of sardine is 0.4517767131328583.
+The similarity of room is 0.44801416993141174.
+Average similarity for road: 0.4684
+
+Query: plane
+The similarity of psyllium is 0.49140167236328125.
+The similarity of independently is 0.4799397885799408.
+The similarity of saturn is 0.4605323374271393.
+The similarity of adamantly is 0.45747968554496765.
+The similarity of 882 is 0.4574127793312073.
+The similarity of shuttle is 0.4490443766117096.
+The similarity of savona is 0.445656418800354.
+The similarity of arkadi is 0.4452115595340729.
+The similarity of reconstruction is 0.4447440207004547.
+The similarity of newfoundland is 0.4433332085609436.
+Average similarity for plane: 0.4575
+
+Query: war
+The similarity of dispute is 0.520444929599762.
+The similarity of consistency is 0.48685210943222046.
+The similarity of ammount is 0.4840315282344818.
+The similarity of legality is 0.4694436192512512.
+The similarity of shadowing is 0.4649517834186554.
+The similarity of suits is 0.46216148138046265.
+The similarity of balanced is 0.4617234766483307.
+The similarity of fighter is 0.45713967084884644.
+The similarity of kurunegala is 0.4564179480075836.
+The similarity of subjects is 0.4546700119972229.
+Average similarity for war: 0.4718
+
+Query: politics
+The similarity of expectational is 0.5667257308959961.
+The similarity of affect is 0.5310079455375671.
+The similarity of silly is 0.49393895268440247.
+The similarity of algonquin is 0.4857223331928253.
+The similarity of amidst is 0.48551928997039795.
+The similarity of mean is 0.4710661768913269.
+The similarity of interviewer is 0.4675019383430481.
+The similarity of condensates is 0.46685880422592163.
+The similarity of norrell is 0.4621446132659912.
+The similarity of travelling is 0.45670855045318604.
+Average similarity for politics: 0.4887
+
+Query: building
+The similarity of routes is 0.5068609714508057.
+The similarity of welding is 0.4734676480293274.
+The similarity of belgo is 0.47282522916793823.
+The similarity of discouragement is 0.47049933671951294.
+The similarity of fecom is 0.46100950241088867.
+The similarity of pfaudler is 0.45674625039100647.
+The similarity of speed is 0.4556768834590912.
+The similarity of dislocations is 0.4523596465587616.
+The similarity of uptrend is 0.4521864652633667.
+The similarity of permitting is 0.45114585757255554.
+Average similarity for building: 0.4653
+
+Query: student
+The similarity of jefferson is 0.5050142407417297.
+The similarity of hedging is 0.4693158268928528.
+The similarity of animation is 0.46924126148223877.
+The similarity of fisted is 0.46393609046936035.
+The similarity of prudence is 0.4526965618133545.
+The similarity of reserve is 0.4515887200832367.
+The similarity of exposures is 0.4515341520309448.
+The similarity of unruly is 0.44356393814086914.
+The similarity of assessments is 0.44342759251594543.
+The similarity of flagging is 0.43252798914909363.
+Average similarity for student: 0.4583
+
+Query: university
+The similarity of nixon is 0.4835317134857178.
+The similarity of somewhate is 0.4823780059814453.
+The similarity of alaska is 0.4765629768371582.
+The similarity of island is 0.46685245633125305.
+The similarity of orinoco is 0.4645400643348694.
+The similarity of crow is 0.4638078808784485.
+The similarity of bayonet is 0.46264031529426575.
+The similarity of anglia is 0.46103301644325256.
+The similarity of minnesota is 0.4513421952724457.
+The similarity of queensland is 0.4488115608692169.
+Average similarity for university: 0.4662
+
+Query: realm
+Not in vocabulary
+
+Query: china
+The similarity of vancouver is 0.5432965159416199.
+The similarity of taiwan is 0.5122991800308228.
+The similarity of pete is 0.49913081526756287.
+The similarity of queensland is 0.4925194978713989.
+The similarity of africa is 0.48175153136253357.
+The similarity of brewing is 0.47520193457603455.
+The similarity of spain is 0.47438883781433105.
+The similarity of dts is 0.47346818447113037.
+The similarity of visualize is 0.4721771776676178.
+The similarity of portugal is 0.46383461356163025.
+Average similarity for china: 0.4888
+
+Query: experience
+The similarity of waste is 0.5539211630821228.
+The similarity of conversations is 0.550557553768158.
+The similarity of congestion is 0.5331301093101501.
+The similarity of corporations is 0.5317327976226807.
+The similarity of faith is 0.5012701749801636.
+The similarity of desirability is 0.48806172609329224.
+The similarity of renedered is 0.47965261340141296.
+The similarity of engineered is 0.47623875737190247.
+The similarity of vitality is 0.4759015738964081.
+The similarity of consult is 0.46164172887802124.
+Average similarity for experience: 0.5052
+
+Query: police
+The similarity of approaches is 0.527545690536499.
+The similarity of qinghai is 0.4966880679130554.
+The similarity of croo is 0.4608738422393799.
+The similarity of jon is 0.45934632420539856.
+The similarity of defrauding is 0.45922818779945374.
+The similarity of interconnect is 0.45583295822143555.
+The similarity of labels is 0.45497164130210876.
+The similarity of affiliated is 0.4504756033420563.
+The similarity of zirconium is 0.44819045066833496.
+The similarity of tapped is 0.4434686303138733.
+Average similarity for police: 0.4657
+
+Query: give
+The similarity of reveal is 0.5532059669494629.
+The similarity of enable is 0.5520963668823242.
+The similarity of redice is 0.5496422648429871.
+The similarity of disclose is 0.547192394733429.
+The similarity of specify is 0.5422837138175964.
+The similarity of complacent is 0.536628007888794.
+The similarity of require is 0.5225330591201782.
+The similarity of approve is 0.5218235850334167.
+The similarity of commit is 0.5208303928375244.
+The similarity of provide is 0.5167838931083679.
+Average similarity for give: 0.5363
+
+Query: create
+The similarity of bring is 0.5195643901824951.
+The similarity of pass is 0.5078698396682739.
+The similarity of expeditiously is 0.507655918598175.
+The similarity of abandon is 0.4942791759967804.
+The similarity of retain is 0.49222075939178467.
+The similarity of receive is 0.49143192172050476.
+The similarity of propose is 0.4899289309978485.
+The similarity of jeopardise is 0.48773735761642456.
+The similarity of correspond is 0.48459872603416443.
+The similarity of spark is 0.48293399810791016.
+Average similarity for create: 0.4958
+
+Query: tell
+The similarity of decide is 0.6396961808204651.
+The similarity of conclude is 0.5783587098121643.
+The similarity of realise is 0.5483250617980957.
+The similarity of wishes is 0.5363691449165344.
+The similarity of proves is 0.5352804660797119.
+The similarity of undecided is 0.5345878601074219.
+The similarity of solve is 0.5340322852134705.
+The similarity of ask is 0.5311762690544128.
+The similarity of listen is 0.5255103707313538.
+The similarity of retaliate is 0.5247965455055237.
+Average similarity for tell: 0.5488
+
+Query: become
+The similarity of proportionately is 0.5396246910095215.
+The similarity of involve is 0.5036112666130066.
+The similarity of indefinately is 0.4959152340888977.
+The similarity of harmful is 0.49111703038215637.
+The similarity of finalized is 0.4866703748703003.
+The similarity of archives is 0.4860959053039551.
+The similarity of propose is 0.478696346282959.
+The similarity of establish is 0.4772242307662964.
+The similarity of saved is 0.47639843821525574.
+The similarity of correspond is 0.4690995514392853.
+Average similarity for become: 0.4904
+
+Query: lack
+The similarity of impetus is 0.5329381227493286.
+The similarity of releasing is 0.519713819026947.
+The similarity of revaluation is 0.5152442455291748.
+The similarity of greater is 0.5010578036308289.
+The similarity of struggled is 0.4905369281768799.
+The similarity of possibility is 0.48813140392303467.
+The similarity of absence is 0.4875892400741577.
+The similarity of decreed is 0.48457640409469604.
+The similarity of flurry is 0.479539692401886.
+The similarity of verge is 0.47736865282058716.
+Average similarity for lack: 0.4977
+
+Query: win
+The similarity of sprint is 0.5544738173484802.
+The similarity of handed is 0.5379106402397156.
+The similarity of forsee is 0.5370848178863525.
+The similarity of endeavour is 0.535929262638092.
+The similarity of sit is 0.5115763545036316.
+The similarity of educators is 0.5033470988273621.
+The similarity of creation is 0.49806174635887146.
+The similarity of approach is 0.4877212941646576.
+The similarity of attract is 0.48513224720954895.
+The similarity of soycomplex is 0.47838857769966125.
+Average similarity for win: 0.5130
+
+Query: help
+The similarity of assistance is 0.5184841156005859.
+The similarity of negates is 0.5110819339752197.
+The similarity of ordering is 0.48969563841819763.
+The similarity of australasian is 0.4887089133262634.
+The similarity of riased is 0.4858204424381256.
+The similarity of countermoves is 0.48353973031044006.
+The similarity of failure is 0.47658571600914.
+The similarity of novacor is 0.4757833182811737.
+The similarity of overdone is 0.4622513949871063.
+The similarity of overcome is 0.4528372883796692.
+Average similarity for help: 0.4845
+
+Query: gain
+The similarity of gains is 0.637369692325592.
+The similarity of charge is 0.6307901740074158.
+The similarity of loss is 0.5601564049720764.
+The similarity of reversal is 0.5250979661941528.
+The similarity of utilization is 0.5052135586738586.
+The similarity of benefit is 0.4992256760597229.
+The similarity of 524 is 0.4833289384841919.
+The similarity of 247 is 0.4821915626525879.
+The similarity of unrealized is 0.4788745641708374.
+The similarity of revenues is 0.473105788230896.
+Average similarity for gain: 0.5275
+
+Query: get
+The similarity of survive is 0.5522473454475403.
+The similarity of earner is 0.5515788793563843.
+The similarity of convert is 0.5390628576278687.
+The similarity of conclude is 0.5346826910972595.
+The similarity of reject is 0.5178033113479614.
+The similarity of take is 0.5145627856254578.
+The similarity of disappear is 0.514249861240387.
+The similarity of feel is 0.510491132736206.
+The similarity of pave is 0.5101156234741211.
+The similarity of reinstate is 0.5054987668991089.
+Average similarity for get: 0.5250
+
+Query: take
+The similarity of shinjuku is 0.519157350063324.
+The similarity of follow is 0.5176764726638794.
+The similarity of get is 0.5145627856254578.
+The similarity of necessitate is 0.5138357877731323.
+The similarity of carry is 0.5057575702667236.
+The similarity of work is 0.5029560327529907.
+The similarity of accrue is 0.4963214695453644.
+The similarity of detrimental is 0.4748936891555786.
+The similarity of bring is 0.4747854769229889.
+The similarity of smooth is 0.4731065034866333.
+Average similarity for take: 0.4993
+
+Query: use
+The similarity of cocoas is 0.5354966521263123.
+The similarity of inception is 0.4659796953201294.
+The similarity of axe is 0.4639369249343872.
+The similarity of encourages is 0.4541332423686981.
+The similarity of components is 0.452348917722702.
+The similarity of abuse is 0.45216166973114014.
+The similarity of ethiopian is 0.45138785243034363.
+The similarity of unrecoverable is 0.45137837529182434.
+The similarity of automatic is 0.44839704036712646.
+The similarity of explored is 0.4469269812107086.
+Average similarity for use: 0.4622
+
+Query: set
+The similarity of lodged is 0.5267527103424072.
+The similarity of gasolines is 0.523245632648468.
+The similarity of upswing is 0.5157406330108643.
+The similarity of build is 0.5001551508903503.
+The similarity of approved is 0.4992270767688751.
+The similarity of responsibility is 0.49859562516212463.
+The similarity of turf is 0.47634100914001465.
+The similarity of quarterly is 0.4686286449432373.
+The similarity of determined is 0.4669288694858551.
+The similarity of irregularities is 0.46337413787841797.
+Average similarity for set: 0.4939
+
+Query: find
+The similarity of revise is 0.5796585083007812.
+The similarity of subscribe is 0.5744481682777405.
+The similarity of like is 0.515060305595398.
+The similarity of trigger is 0.504744291305542.
+The similarity of certify is 0.5004637241363525.
+The similarity of turf is 0.5002814531326294.
+The similarity of stick is 0.49937936663627625.
+The similarity of ensure is 0.49728941917419434.
+The similarity of assess is 0.4960627555847168.
+The similarity of fail is 0.495695561170578.
+Average similarity for find: 0.5163
+
+Query: increase
+The similarity of decrease is 0.5879545211791992.
+The similarity of rise is 0.5605190992355347.
+The similarity of drop is 0.5467967391014099.
+The similarity of fall is 0.5425843000411987.
+The similarity of decline is 0.520232081413269.
+The similarity of victim is 0.5055869221687317.
+The similarity of devaluation is 0.4926299452781677.
+The similarity of voluntarily is 0.48818454146385193.
+The similarity of increases is 0.4721516966819763.
+The similarity of evil is 0.46751511096954346.
+Average similarity for increase: 0.5184
+
+Query: difficult
+The similarity of promising is 0.5609489679336548.
+The similarity of quite is 0.5468052625656128.
+The similarity of opportunity is 0.5269804000854492.
+The similarity of vital is 0.5227603912353516.
+The similarity of important is 0.5141481757164001.
+The similarity of thin is 0.5047929883003235.
+The similarity of suject is 0.5028964877128601.
+The similarity of likely is 0.5024750232696533.
+The similarity of profitable is 0.492147833108902.
+The similarity of enough is 0.49048590660095215.
+Average similarity for difficult: 0.5164
+
+Query: go
+The similarity of just is 0.5374882817268372.
+The similarity of escalated is 0.5056162476539612.
+The similarity of enable is 0.5027369260787964.
+The similarity of reasonable is 0.4972394108772278.
+The similarity of flattening is 0.4936710000038147.
+The similarity of replacements is 0.4871271848678589.
+The similarity of reach is 0.4860048294067383.
+The similarity of exactly is 0.4839843213558197.
+The similarity of delimitation is 0.4803810119628906.
+The similarity of get is 0.4774077236652374.
+Average similarity for go: 0.4952
+
+Query: man
+The similarity of bury is 0.6063100099563599.
+The similarity of occasional is 0.5644429326057434.
+The similarity of safco is 0.5029008984565735.
+The similarity of robertus is 0.49280112981796265.
+The similarity of meetings is 0.49024802446365356.
+The similarity of earmark is 0.4786367118358612.
+The similarity of port is 0.47083768248558044.
+The similarity of penhale is 0.4651014804840088.
+The similarity of morobe is 0.4637781083583832.
+The similarity of 237p is 0.461843341588974.
+Average similarity for man: 0.4997
+
+Query: ten
+The similarity of two is 0.6250772476196289.
+The similarity of eight is 0.6055492162704468.
+The similarity of five is 0.6037567853927612.
+The similarity of four is 0.5752211809158325.
+The similarity of three is 0.5672180652618408.
+The similarity of seven is 0.5496607422828674.
+The similarity of onverdacht is 0.4641621708869934.
+The similarity of dozen is 0.46191176772117615.
+The similarity of tenth is 0.461154967546463.
+The similarity of 10 is 0.4461912512779236.
+Average similarity for ten: 0.5360
+
+Query: year
+The similarity of week is 0.6131556630134583.
+The similarity of month is 0.5957979559898376.
+The similarity of sharemarket is 0.5275908708572388.
+The similarity of persisted is 0.5122499465942383.
+The similarity of usual is 0.47778210043907166.
+The similarity of fifths is 0.4734290540218353.
+The similarity of fid is 0.45923087000846863.
+The similarity of 160 is 0.4568227231502533.
+The similarity of season is 0.45168888568878174.
+The similarity of yr is 0.44815191626548767.
+Average similarity for year: 0.5016
+
+==================================================
+--- Detailed Analysis for 4 Selected Words ---
+
+>>> Detailed analysis for 'generally':
+The similarity of sluggish is 0.5687408447265625.
+The similarity of caution is 0.5398333072662354.
+The similarity of quiet is 0.5398073196411133.
+The similarity of monsoon is 0.5094985961914062.
+The similarity of faced is 0.5039456486701965.
+The similarity of busines is 0.4992333650588989.
+The similarity of absent is 0.49884048104286194.
+The similarity of hypertension is 0.49840638041496277.
+The similarity of attibuted is 0.4974094033241272.
+The similarity of sierras is 0.4956842064857483.
+Average similarity for generally: 0.5151
+
+>>> Detailed analysis for 'powerful':
+The similarity of availability is 0.560676097869873.
+The similarity of surprises is 0.5449832677841187.
+The similarity of cutbacks is 0.531890332698822.
+The similarity of forces is 0.531073272228241.
+The similarity of serious is 0.5172025561332703.
+The similarity of technical is 0.5128352642059326.
+The similarity of danville is 0.5049704909324646.
+The similarity of ridicule is 0.5045566558837891.
+The similarity of cope is 0.4981863498687744.
+The similarity of remittance is 0.49704745411872864.
+Average similarity for powerful: 0.5203
+
+>>> Detailed analysis for 'difficult':
+The similarity of promising is 0.5609489679336548.
+The similarity of quite is 0.5468052625656128.
+The similarity of opportunity is 0.5269804000854492.
+The similarity of vital is 0.5227603912353516.
+The similarity of important is 0.5141481757164001.
+The similarity of thin is 0.5047929883003235.
+The similarity of suject is 0.5028964877128601.
+The similarity of likely is 0.5024750232696533.
+The similarity of profitable is 0.492147833108902.
+The similarity of enough is 0.49048590660095215.
+Average similarity for difficult: 0.5164
+
+>>> Detailed analysis for 'gain':
+The similarity of gains is 0.637369692325592.
+The similarity of charge is 0.6307901740074158.
+The similarity of loss is 0.5601564049720764.
+The similarity of reversal is 0.5250979661941528.
+The similarity of utilization is 0.5052135586738586.
+The similarity of benefit is 0.4992256760597229.
+The similarity of 524 is 0.4833289384841919.
+The similarity of 247 is 0.4821915626525879.
+The similarity of unrealized is 0.4788745641708374.
+The similarity of revenues is 0.473105788230896.
+Average similarity for gain: 0.5275

@@ -1,0 +1,245 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{geometry}
+\usepackage{longtable}
+\geometry{margin=1in}
+
+\title{Word Embeddings Evaluation Report\\Project 1: CBOW and Project 2: Skip-Gram}
+\author{Artificial Intelligence Course\\Student ID: 225040254}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+This report follows the three required evaluation tasks in the project documents:
+K-nearest-neighbor similarity, SimLex-999 golden-standard similarity, and analogy
+reasoning. The embeddings were trained on the Reuters corpus. Project 1 evaluates
+CBOW, while Project 2 evaluates Skip-Gram. Skip-Gram with negative sampling
+(SGNS) is also reported as an additional Project 2 variant because it is included in
+the provided training code.
+
+\section{Task 1: KNN Similarity Evaluation}
+\subsection{Method}
+For each of the 50 required query words, cosine similarity was computed against
+all words in the vocabulary. The query word itself was excluded, and the top 10
+nearest neighbors were selected. For each query word,
+\[
+AvgSim_i=\frac{1}{10}\sum_{j=1}^{10}sim(word_i,knn_j)
+\]
+was computed, and the final score was the average over all available query words.
+The complete top-10 results and per-word averages are saved in the KNN output
+files for CBOW, Skip-Gram, and SGNS.
+
+\subsection{Overall Results}
+\begin{table}[h]
+\centering
+\caption{KNN average similarity}
+\begin{tabular}{lc}
+\toprule
+Model & Overall average similarity \\
+\midrule
+CBOW & 0.4914 \\
+Skip-Gram & 0.5012 \\
+SGNS & 0.5435 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Four Randomly Selected Query Words}
+Using the student ID as the random seed, the four selected words are
+\texttt{generally}, \texttt{powerful}, \texttt{difficult}, and \texttt{gain}.
+
+\begin{table}[h]
+\centering
+\caption{Average top-10 similarity for the four selected words}
+\begin{tabular}{lccc}
+\toprule
+Word & CBOW & Skip-Gram & SGNS \\
+\midrule
+generally & 0.4836 & 0.5151 & 0.5370 \\
+powerful & 0.4771 & 0.5203 & 0.4332 \\
+difficult & 0.5010 & 0.5164 & 0.5991 \\
+gain & 0.4928 & 0.5275 & 0.7434 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The KNN results show that all three models capture some local distributional
+patterns, especially for time words and finance-related words. However, many
+neighbors are still noisy, rare, or corpus-specific. This is expected because Reuters
+is a relatively specialized news corpus and the embeddings are only 64-dimensional.
+Skip-Gram improves slightly over CBOW in the overall KNN score, and SGNS gives
+the highest average similarity, especially for \texttt{gain}, where finance terms form
+a stronger cluster.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.48\textwidth]{../outputs/figures/cbow_knn_selected_words.png}
+\includegraphics[width=0.48\textwidth]{../outputs/figures/skipgram_knn_selected_words.png}
+\caption{KNN plots for CBOW and Skip-Gram}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.55\textwidth]{../outputs/figures/sgns_knn_selected_words.png}
+\caption{KNN plot for SGNS}
+\end{figure}
+
+\section{Task 2: SimLex-999 Golden Standard Evaluation}
+\subsection{Method}
+For each SimLex-999 word pair available in the model vocabulary, cosine similarity
+was computed and scaled to the required range:
+\[
+score=(cosine+1)\times 5.
+\]
+The Spearman rank correlation between the scaled embedding scores and the human
+gold-standard scores was then calculated. The full random 20-pair samples are saved
+in the SimLex output files.
+
+\subsection{Overall Results}
+\begin{table}[h]
+\centering
+\caption{SimLex-999 Spearman correlation}
+\begin{tabular}{lcc}
+\toprule
+Model & Evaluated pairs & Spearman correlation \\
+\midrule
+CBOW & 680 & 0.1280 \\
+Skip-Gram & 680 & 0.1328 \\
+SGNS & 680 & 0.0713 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The random 20 pairs include examples such as \texttt{cloud--storm},
+\texttt{school--grade}, \texttt{beg--ask}, \texttt{absence--presence},
+\texttt{corporation--business}, \texttt{occur--happen}, and
+\texttt{argue--persuade}. CBOW and Skip-Gram both overestimate some antonym or
+contrastive pairs because such words often occur in similar contexts. They also
+underestimate several near-synonyms, showing that distributional similarity does
+not always match human semantic similarity. Skip-Gram is slightly better than CBOW
+on the overall Spearman score, while SGNS is weaker on this evaluation.
+
+\subsection{Random 20 Pair Results and Comments}
+The following table follows the requested loop: for each selected pair, the CBOW
+result is shown first, the Skip-Gram result is shown second, and a short comparison
+comment is provided.
+
+\small
+\begin{longtable}{p{0.20\textwidth}ccc p{0.38\textwidth}}
+\caption{Random 20 SimLex-999 pairs: CBOW and Skip-Gram comparison}\\
+\toprule
+Pair & Human & CBOW & Skip-Gram & Comment \\
+\midrule
+\endfirsthead
+\toprule
+Pair & Human & CBOW & Skip-Gram & Comment \\
+\midrule
+\endhead
+cloud--storm & 5.60 & 5.69 & 5.95 & Both are close to the human score; CBOW is slightly closer, while Skip-Gram gives a stronger weather-context association. \\
+school--grade & 4.42 & 4.58 & 4.33 & Both models match this related-but-not-identical pair well; Skip-Gram is marginally closer. \\
+beg--ask & 6.00 & 3.93 & 5.92 & CBOW underestimates the request-verb relation; Skip-Gram captures it much better. \\
+absence--presence & 0.40 & 6.01 & 6.42 & Both models fail on this antonym pair because opposite words can occur in similar contexts. \\
+give--deny & 1.43 & 5.66 & 7.00 & Both overestimate the pair; Skip-Gram is worse here because it treats the two common verbs as contextually similar. \\
+grass--moss & 5.00 & 6.03 & 4.49 & CBOW overestimates and Skip-Gram slightly underestimates; both capture the nature-related topic. \\
+corporation--business & 9.02 & 4.94 & 5.50 & Both underestimate this near-synonym pair; Skip-Gram is closer but still too low. \\
+inexpensive--cheap & 8.72 & 5.53 & 5.34 & Both underestimate synonymy, showing limited lexical-semantic precision. \\
+dirty--cheap & 1.60 & 5.50 & 4.64 & Both overestimate a low-similarity pair; Skip-Gram is less wrong. \\
+begin--go & 7.42 & 7.95 & 6.28 & CBOW is closer; Skip-Gram underestimates the event-start relation. \\
+bean--coffee & 5.15 & 6.35 & 7.09 & Both overestimate due to strong topical co-occurrence; CBOW is closer. \\
+give--know & 0.88 & 5.75 & 6.20 & Both fail by assigning high similarity to very common verbs. \\
+apartment--hotel & 3.33 & 5.98 & 6.09 & Both overestimate because the words share lodging contexts. \\
+value--belief & 7.07 & 5.52 & 5.28 & Both underestimate this abstract semantic relation; CBOW is slightly closer. \\
+menu--order & 3.62 & 5.10 & 4.59 & Both overestimate restaurant-context relatedness; Skip-Gram is closer. \\
+occur--happen & 9.32 & 7.35 & 6.94 & Both recognize synonymy but underestimate the very high human score; CBOW is closer. \\
+tower--bell & 1.90 & 4.79 & 6.09 & Both overestimate because the pair can co-occur; CBOW is less wrong. \\
+forget--know & 0.92 & 6.23 & 6.84 & Both overestimate another contrastive verb pair; CBOW is slightly closer. \\
+argue--persuade & 6.23 & 5.04 & 6.67 & Skip-Gram is closer and better captures the communication relation. \\
+strength--capability & 5.28 & 5.46 & 6.25 & CBOW is closer; Skip-Gram overestimates the abstract relation. \\
+\bottomrule
+\end{longtable}
+\normalsize
+
+\section{Task 3: Analogy Reasoning Evaluation}
+\subsection{Method}
+For each analogy \(A:B::C:D\), the predicted vector is
+\[
+D_{pred}=\vec{B}-\vec{A}+\vec{C}.
+\]
+The nearest word by cosine similarity is selected as the answer. The given words
+\(A\), \(B\), and \(C\) are excluded from the search, as required by the project
+description. Ten random examples are written to each analogy output file. The plots
+show the 64-dimensional predicted vector and the vector of the nearest search
+result.
+
+\subsection{Overall Results}
+\begin{table}[h]
+\centering
+\caption{Analogy reasoning accuracy}
+\begin{tabular}{lccc}
+\toprule
+Model & Covered questions & Correct & Accuracy \\
+\midrule
+CBOW & 4614 & 7 & 0.15\% \\
+Skip-Gram & 4614 & 17 & 0.37\% \\
+SGNS & 4614 & 7 & 0.15\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Category-wise analogy results}
+\begin{tabular}{lccc}
+\toprule
+Category & CBOW & Skip-Gram & SGNS \\
+\midrule
+family & 0/20 & 1/20 & 0/20 \\
+gram1-adjective-to-adverb & 0/552 & 0/552 & 0/552 \\
+gram2-opposite & 3/272 & 0/272 & 0/272 \\
+gram3-comparative & 1/1056 & 8/1056 & 5/1056 \\
+gram4-superlative & 1/380 & 0/380 & 0/380 \\
+gram5-present-participle & 0/552 & 1/552 & 0/552 \\
+gram7-past-tense & 2/1056 & 5/1056 & 2/1056 \\
+gram8-plural & 0/306 & 0/306 & 0/306 \\
+gram9-plural-verbs & 0/420 & 2/420 & 0/420 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The analogy accuracy is very low for all models. Only 4614 of the 19544 analogy
+questions have all four words in the vocabulary, and most covered questions are
+syntactic morphology cases. The models were trained on a small Reuters corpus with
+64-dimensional vectors, so the linear relationships needed for analogy reasoning are
+weak. Skip-Gram performs best, but the absolute score remains poor.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.75\textwidth]{../outputs/figures/cbow_analogy_vectors_64d.png}
+\caption{CBOW analogy vectors: \(D_{pred}\) and nearest word vector}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.75\textwidth]{../outputs/figures/skipgram_analogy_vectors_64d.png}
+\caption{Skip-Gram analogy vectors: \(D_{pred}\) and nearest word vector}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.75\textwidth]{../outputs/figures/sgns_analogy_vectors_64d.png}
+\caption{SGNS analogy vectors: \(D_{pred}\) and nearest word vector}
+\end{figure}
+
+\section{Conclusion}
+Across the required evaluations, Skip-Gram is slightly stronger than CBOW on KNN,
+SimLex-999, and analogy reasoning. SGNS has the highest KNN average but does not
+improve SimLex or analogy accuracy here. The low analogy results are mainly due to
+limited vocabulary coverage, limited corpus size, and weak linear structure in these
+64-dimensional Reuters-trained embeddings.
+
+\end{document}

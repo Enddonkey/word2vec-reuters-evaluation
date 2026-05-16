@@ -1,0 +1,70 @@
+Model: SKIPGRAM
+Student ID: 225040254
+==================================================
+
+Total evaluated pairs: 680
+
+--- Random 20 Word Pairs ---
+
+Word pair: cloud and storm
+The standard similarity is 5.6 and the one calculated by embeddings is 5.95
+
+Word pair: school and grade
+The standard similarity is 4.42 and the one calculated by embeddings is 4.33
+
+Word pair: beg and ask
+The standard similarity is 6.0 and the one calculated by embeddings is 5.92
+
+Word pair: absence and presence
+The standard similarity is 0.4 and the one calculated by embeddings is 6.42
+
+Word pair: give and deny
+The standard similarity is 1.43 and the one calculated by embeddings is 7.00
+
+Word pair: grass and moss
+The standard similarity is 5.0 and the one calculated by embeddings is 4.49
+
+Word pair: corporation and business
+The standard similarity is 9.02 and the one calculated by embeddings is 5.50
+
+Word pair: inexpensive and cheap
+The standard similarity is 8.72 and the one calculated by embeddings is 5.34
+
+Word pair: dirty and cheap
+The standard similarity is 1.6 and the one calculated by embeddings is 4.64
+
+Word pair: begin and go
+The standard similarity is 7.42 and the one calculated by embeddings is 6.28
+
+Word pair: bean and coffee
+The standard similarity is 5.15 and the one calculated by embeddings is 7.09
+
+Word pair: give and know
+The standard similarity is 0.88 and the one calculated by embeddings is 6.20
+
+Word pair: apartment and hotel
+The standard similarity is 3.33 and the one calculated by embeddings is 6.09
+
+Word pair: value and belief
+The standard similarity is 7.07 and the one calculated by embeddings is 5.28
+
+Word pair: menu and order
+The standard similarity is 3.62 and the one calculated by embeddings is 4.59
+
+Word pair: occur and happen
+The standard similarity is 9.32 and the one calculated by embeddings is 6.94
+
+Word pair: tower and bell
+The standard similarity is 1.9 and the one calculated by embeddings is 6.09
+
+Word pair: forget and know
+The standard similarity is 0.92 and the one calculated by embeddings is 6.84
+
+Word pair: argue and persuade
+The standard similarity is 6.23 and the one calculated by embeddings is 6.67
+
+Word pair: strength and capability
+The standard similarity is 5.28 and the one calculated by embeddings is 6.25
+
+==================================================
+The spearman correlation between the standard and calculated similarity is: 0.13281402415798618

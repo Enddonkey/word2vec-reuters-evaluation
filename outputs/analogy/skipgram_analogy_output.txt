@@ -1,0 +1,70 @@
+Model: SKIPGRAM
+Student ID: 225040254
+==================================================
+
+--- Random 10 Analogy Examples ---
+
+Example 1 [gram3-comparative]:
+  Query: old : older = small : ?
+  Expected: smaller, Predicted: ourselves
+  Result: Incorrect
+
+Example 2 [gram3-comparative]:
+  Query: good : better = cold : ?
+  Expected: colder, Predicted: random
+  Result: Incorrect
+
+Example 3 [gram3-comparative]:
+  Query: fast : faster = simple : ?
+  Expected: simpler, Predicted: conditios
+  Result: Incorrect
+
+Example 4 [gram9-plural-verbs]:
+  Query: slow : slows = increase : ?
+  Expected: increases, Predicted: herculaneum
+  Result: Incorrect
+
+Example 5 [gram3-comparative]:
+  Query: simple : simpler = safe : ?
+  Expected: safer, Predicted: ormet
+  Result: Incorrect
+
+Example 6 [gram4-superlative]:
+  Query: good : best = small : ?
+  Expected: smallest, Predicted: generic
+  Result: Incorrect
+
+Example 7 [gram1-adjective-to-adverb]:
+  Query: possible : possibly = rare : ?
+  Expected: rarely, Predicted: crunched
+  Result: Incorrect
+
+Example 8 [gram1-adjective-to-adverb]:
+  Query: unfortunate : unfortunately = free : ?
+  Expected: freely, Predicted: infested
+  Result: Incorrect
+
+Example 9 [gram3-comparative]:
+  Query: tough : tougher = great : ?
+  Expected: greater, Predicted: outstandings
+  Result: Incorrect
+
+Example 10 [gram7-past-tense]:
+  Query: knowing : knew = increasing : ?
+  Expected: increased, Predicted: qualfied
+  Result: Incorrect
+
+==================================================
+Total: 4614 questions, 17 correct
+Accuracy: 0.37%
+
+--- Category Breakdown ---
+Category: family, 1/20
+Category: gram1-adjective-to-adverb, 0/552
+Category: gram2-opposite, 0/272
+Category: gram3-comparative, 8/1056
+Category: gram4-superlative, 0/380
+Category: gram5-present-participle, 1/552
+Category: gram7-past-tense, 5/1056
+Category: gram8-plural, 0/306
+Category: gram9-plural-verbs, 2/420

@@ -1,0 +1,24 @@
+# Local/editor state
+.claude/
+.vscode/
+.idea/
+
+# Python caches
+__pycache__/
+*.py[cod]
+build/
+
+# LaTeX auxiliary files
+reports/build/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Downloaded upstream course repository kept locally for reference
+external/plm-nlp-code/
